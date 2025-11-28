@@ -150,8 +150,8 @@ Based on predictive modeling and market similarity, ABG Motors should <b>enter t
 
 <h2>🙋‍♂️ Author</h2>
 <p>
-<b>Pratik Prashant Sutar</b><br>
-B.Tech in Computer Science & Engineering (Data Science)<br>
-GitHub: <a href="https://github.com/pratiksutar841">pratiksutar841</a><br>
-LinkedIn: <a href="#">https://www.linkedin.com/in/pratik-sutar-/</a>
+<b>Laxmi Shankarappa Melkeri</b><br>
+Masters in statistics<br>
+GitHub: <a href="https://github.com/laxmimelkeri1774-hub">laxmimelkeri1774</a><br>
+LinkedIn: <a href="#">https://www.linkedin.com/in/laxmi-melkeri-269b2822a-/</a>
 </p>
